@@ -1,0 +1,9 @@
+services:
+  cafe-info-card:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cafe-info-card
+    ports:
+      - "8080:80"
+    restart: unless-stopped

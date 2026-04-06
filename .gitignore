@@ -1,0 +1,15 @@
+node_modules
+dist
+/docs/superpowers/plans
+/docs/superpowers/specs
+.tmux-logs
+.codex
+.gstack
+/legacy
+/preview-concepts
+/screenshots
+.DS_Store
+*.log
+.env*
+npm-debug.log*
+.cache
